@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cargaran.github.io/cargaran-course-hubs/sitemap.xml
